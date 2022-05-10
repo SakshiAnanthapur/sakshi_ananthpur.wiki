@@ -1,11 +1,14 @@
-  ### ENGINEEREING EXPLORATION
+  #ENGINEEREING EXPLORATION
 
   PROJECT COURSE DETAILS
  
-###  PROJECT NAME :" VENDING MACHINE "
+## PROJECT NAME :" VENDING MACHINE "
+|question| solutions|
+|--------|----------|
+|MODEL NAME| medicine vending machine|
+|SOURCE/LINK|https://youtu.be/2iEwzeNC6vI|
+|IMAGE|![image](https://user-images.githubusercontent.com/105209546/167699995-37a03545-af7a-4613-b950-ce55f7b9db2e.png)|
+|PRINCIPLE |it senses the person/the object and vends/dispenses the medicine which they request for, it works through the programming of arduino and the actuator used is servo motor|
+|COMPONENTS USED| arduino, Servo Motors, container, keypad, digital display, ir sensor, buzzer|
+|USES OF THE MACHINE| it can be used in hospitals, or in home as well, it can assist all those illliterate and specially abled people|
 
-PROJECT DETAILS :-
-MODEL NAME :-COFFEE VENDING MACHINE.
-PRINCIPLE :-In coffee makers ,sensors detect if the coil is getting too hot and cut off the current .Then , when it cools down ,they turn the current back on.
-https://home.howstuffworks.com/coffee-maker.htm#:~:text=In%20coffee%20makers%2C%20sensors%20detect,sense%20too%20high%20a%20temperature
-WORKING :- 
