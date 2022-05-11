@@ -2,7 +2,7 @@
 
   PROJECT COURSE DETAILS
  
-## PROJECT NAME :" VENDING MACHINE "
+## PROJECT NAME :"  MEDICINE VENDING MACHINE "
 |question| solutions|
 |--------|----------|
 |MODEL NAME| medicine vending machine|
